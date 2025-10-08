@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>霓虹反應：生存模式</title>
+    <link href="https://fonts.googleapis.com/css2?family=Turret+Road:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="header">
+            <div class="score-container">
+                <span>分數</span>
+                <p id="current-score">0</p>
+            </div>
+            <div id="rule-display">
+                <span id="rule-text"></span>
+            </div>
+            <div class="score-container">
+                <span>最高分</span>
+                <p id="best-score">0</p>
+            </div>
+        </div>
+
+        <div id="stimulus-container">
+            <!-- SVG 箭頭會由 JS 插入此處 -->
+        </div>
+
+        <div id="time-bar-container">
+            <div id="time-bar"></div>
+        </div>
+
+        <div id="game-overlay">
+            <h1 id="overlay-title">霓虹反應</h1>
+            <p id="overlay-text">按下任意箭頭鍵開始</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
